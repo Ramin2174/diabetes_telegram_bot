@@ -1,0 +1,22 @@
+2025-08-26 01:38:21,979 | INFO | در حال دریافت داده‌های Google Trends برای بازه زمانی: today 1-m...
+2025-08-26 01:38:23,771 | ERROR | خطا در اجرای گزارش اصلی: The request failed: Google returned a response with code 429
+Traceback (most recent call last):
+  File "h:\ai\diabetes_telegram_bot\diabetes_report_generator.py", line 243, in run_report_once
+  File "h:\ai\diabetes_telegram_bot\diabetes_report_generator.py", line 95, in fetch_related_queries
+  File "h:\ai\diabetes_telegram_bot\diabetes_report_generator.py", line 77, in collect
+  File "C:\Users\Ramin\AppData\Local\Programs\Python\Python313\Lib\site-packages\pytrends\request.py", line 189, in build_payload
+    self._tokens()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Ramin\AppData\Local\Programs\Python\Python313\Lib\site-packages\pytrends\request.py", line 195, in _tokens
+    widget_dicts = self._get_data(
+                   ~~~~~~~~~~~~~~^
+        url=TrendReq.GENERAL_URL,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        trim_chars=4,
+        ^^^^^^^^^^^^^
+    )['widgets']
+    ^
+  File "C:\Users\Ramin\AppData\Local\Programs\Python\Python313\Lib\site-packages\pytrends\request.py", line 159, in _get_data
+    raise exceptions.TooManyRequestsError.from_response(response)
+pytrends.exceptions.TooManyRequestsError: The request failed: Google returned a response with code 429
